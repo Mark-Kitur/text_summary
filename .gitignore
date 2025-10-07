@@ -1,0 +1,82 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+*.csv
+
+# Distribution / packaging
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Virtual environments
+env/
+venv/
+.venv/
+ENV/
+venv.bak/
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+
+# Jupyter Notebook checkpoints and outputs
+.ipynb_checkpoints/
+# Keep the notebook files themselves tracked, but ignore automatically created checkpoint files
+
+# Model weights, checkpoints and logs (large files)
+checkpoints/
+models/
+saved_models/
+*.pt
+*.pth
+*.ckpt
+logs/
+*.log
+
+# Data - typically large; enable if you store raw data outside the repo
+# Uncomment or add your dataset dirs if you want them ignored
+# data/
+# *.csv
+
+# IDEs and editors
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Secrets and environment files
+.env
+.env.*
+.envrc
+secrets.json
+*.pem
+*.key
+
+# Optional: ignore local config files
+local_settings.py
+
+# End of file
